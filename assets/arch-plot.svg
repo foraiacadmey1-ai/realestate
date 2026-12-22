@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="skyP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E5EA"/>
+      <stop offset="100%" stop-color="#F7E4C3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#skyP)"/>
+  <!-- Rolling green hills -->
+  <path d="M0,250 Q220,190 450,240 T800,220 L800,520 L0,520 Z" fill="#5D8768"/>
+  <path d="M0,290 Q260,250 540,290 T800,280 L800,520 L0,520 Z" fill="#466F52"/>
+  <!-- Paved avenue -->
+  <polygon points="350,275 450,275 620,520 180,520" fill="#7D7A74"/>
+  <line x1="400" y1="280" x2="400" y2="520" stroke="#EBE6DC" stroke-width="4" stroke-dasharray="18 14"/>
+  <!-- Plot boundary markers -->
+  <polygon points="80,350 280,350 210,480 40,480" fill="#638E6B" stroke="#F4EFE6" stroke-width="3"/>
+  <polygon points="520,350 720,350 760,480 590,480" fill="#638E6B" stroke="#F4EFE6" stroke-width="3"/>
+  <!-- Avenue trees -->
+  <circle cx="250" cy="310" r="28" fill="#2A4D38"/>
+  <circle cx="550" cy="310" r="28" fill="#2A4D38"/>
+</svg>
