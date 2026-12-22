@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <rect width="800" height="520" fill="#E9E4DC"/>
+  <rect x="0" y="360" width="800" height="160" fill="#C9BA9F"/>
+  <!-- Glass curtain wall -->
+  <rect x="80" y="45" width="640" height="285" fill="#9ABCC5"/>
+  <g stroke="#2F373B" stroke-width="6">
+    <line x1="240" y1="45" x2="240" y2="330"/>
+    <line x1="400" y1="45" x2="400" y2="330"/>
+    <line x1="560" y1="45" x2="560" y2="330"/>
+  </g>
+  <!-- Conference table -->
+  <rect x="170" y="325" width="460" height="65" rx="10" fill="#7D5636"/>
+  <!-- Chairs -->
+  <g fill="#263136">
+    <rect x="210" y="295" width="44" height="32" rx="6"/>
+    <rect x="310" y="295" width="44" height="32" rx="6"/>
+    <rect x="440" y="295" width="44" height="32" rx="6"/>
+    <rect x="540" y="295" width="44" height="32" rx="6"/>
+  </g>
+  <!-- Acoustic slats -->
+  <g fill="#A87E51">
+    <rect x="20" y="50" width="10" height="310"/>
+    <rect x="38" y="50" width="10" height="310"/>
+    <rect x="56" y="50" width="10" height="310"/>
+  </g>
+</svg>
