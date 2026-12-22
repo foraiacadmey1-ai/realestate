@@ -1,0 +1,127 @@
+/* ============================================================================
+   Aavaas Realty — Design Tokens & Theme System (Light & Dark Mode)
+   ============================================================================ */
+
+:root {
+  /* Fonts */
+  --font-display: 'Fraunces', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+  /* Light Mode Palette — Warm Architectural Limestone & Heritage Emerald */
+  --bg: #F7F4EE;
+  --bg-elevated: #EFEAE1;
+  --surface: #FFFFFF;
+  --surface-2: #F3EFE8;
+  --surface-glass: rgba(247, 244, 238, 0.86);
+  --surface-glass-strong: rgba(255, 255, 255, 0.94);
+
+  --ink: #171A1D;
+  --ink-secondary: #3B4148;
+  --ink-muted: #5F6670;
+  --ink-subtle: #7E858E;
+
+  --border: #E2DBD0;
+  --border-strong: #CCC3B4;
+
+  --accent: #184E3E;
+  --accent-hover: #123B2F;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #E5EFEA;
+  --accent-soft-border: #C4D9CE;
+
+  --gold: #A8762E;
+  --gold-soft: #F7EFE2;
+  --gold-border: #E3CFA9;
+
+  --danger: #B63A32;
+  --danger-soft: #FCECEB;
+  --success: #1B6D4B;
+  --success-soft: #E5F4EC;
+  --info: #285E8E;
+  --info-soft: #E8F1F8;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(23, 26, 29, 0.05);
+  --shadow-sm: 0 4px 12px rgba(23, 26, 29, 0.06);
+  --shadow-md: 0 12px 32px rgba(23, 26, 29, 0.09);
+  --shadow-lg: 0 24px 60px rgba(23, 26, 29, 0.14);
+  --shadow-focus: 0 0 0 3px rgba(24, 78, 62, 0.22);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-slow: 520ms;
+
+  /* Layout */
+  --container-max: 1280px;
+  --header-h: 74px;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-lightbox: 400;
+  --z-toast: 500;
+}
+
+[data-theme="dark"] {
+  --bg: #0D1113;
+  --bg-elevated: #141A1D;
+  --surface: #161C20;
+  --surface-2: #1E252A;
+  --surface-glass: rgba(13, 17, 19, 0.86);
+  --surface-glass-strong: rgba(22, 28, 32, 0.94);
+
+  --ink: #F2EFE9;
+  --ink-secondary: #D4CFC6;
+  --ink-muted: #9BA3AC;
+  --ink-subtle: #78828D;
+
+  --border: #252E34;
+  --border-strong: #344048;
+
+  --accent: #4CB58F;
+  --accent-hover: #63C7A3;
+  --accent-contrast: #0B1A14;
+  --accent-soft: rgba(76, 181, 143, 0.14);
+  --accent-soft-border: rgba(76, 181, 143, 0.32);
+
+  --gold: #DBA95E;
+  --gold-soft: rgba(219, 169, 94, 0.14);
+  --gold-border: rgba(219, 169, 94, 0.3);
+
+  --danger: #EA736B;
+  --danger-soft: rgba(234, 115, 107, 0.14);
+  --success: #5AC491;
+  --success-soft: rgba(90, 196, 145, 0.14);
+  --info: #6CA9E2;
+  --info-soft: rgba(108, 169, 226, 0.14);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.62);
+  --shadow-focus: 0 0 0 3px rgba(76, 181, 143, 0.32);
+}
+
+/* Smooth theme cross-fade on toggle */
+html.theme-transitioning,
+html.theme-transitioning body,
+html.theme-transitioning .header,
+html.theme-transitioning .card,
+html.theme-transitioning .modal-panel,
+html.theme-transitioning .input,
+html.theme-transitioning .btn,
+html.theme-transitioning .footer {
+  transition: background-color 320ms var(--ease-out),
+              border-color 320ms var(--ease-out),
+              color 240ms var(--ease-out) !important;
+}
