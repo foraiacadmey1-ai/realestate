@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141C28"/>
+      <stop offset="65%" stop-color="#354355"/>
+      <stop offset="100%" stop-color="#C88D5A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#dusk)"/>
+  <!-- City skyline silhouettes -->
+  <g fill="#16202C" opacity="0.85">
+    <rect x="40" y="190" width="60" height="200"/>
+    <rect x="120" y="140" width="80" height="250"/>
+    <rect x="230" y="210" width="65" height="180"/>
+    <rect x="500" y="160" width="75" height="230"/>
+    <rect x="610" y="130" width="90" height="260"/>
+    <rect x="720" y="200" width="55" height="190"/>
+  </g>
+  <!-- Terrace deck -->
+  <rect x="0" y="340" width="800" height="180" fill="#2A2420"/>
+  <!-- Glass balustrade -->
+  <rect x="0" y="290" width="800" height="50" fill="#9AC4CE" opacity="0.22"/>
+  <line x1="0" y1="290" x2="800" y2="290" stroke="#D8D2C8" stroke-width="4"/>
+  <!-- Lounge seating -->
+  <rect x="150" y="365" width="220" height="72" rx="12" fill="#EFE9DF"/>
+  <rect x="430" y="385" width="160" height="44" rx="8" fill="#8C6239"/>
+  <!-- Warm lanterns -->
+  <circle cx="480" cy="368" r="14" fill="#FFD384"/>
+  <circle cx="540" cy="368" r="14" fill="#FFD384"/>
+</svg>
